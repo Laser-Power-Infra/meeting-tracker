@@ -1,0 +1,48 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// A person whose meetings are tracked (Deepak Goel, Debesh Goel).
+model Owner {
+  id       String    @id
+  name     String
+  trackers Tracker[]
+  meetings Meeting[]
+  users    AppUser[]
+}
+
+// Someone who can sign in. Admins see every owner; others see only "owners".
+model AppUser {
+  email        String  @id
+  name         String?
+  isAdmin      Boolean @default(false)
+  passwordHash String?
+  owners       Owner[]
+}
+
+model Tracker {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  sheetUrl  String
+  ownerId   String
+  owner     Owner    @relation(fields: [ownerId], references: [id])
+  createdAt DateTime @default(now())
+}
+
+model Meeting {
+  id          Int      @id @default(autoincrement())
+  title       String
+  meetingDate DateTime @db.Date
+  ownerId     String
+  owner       Owner    @relation(fields: [ownerId], references: [id])
+  driveUrl    String?  @unique
+  notes       String?
+  status      String   @default("new")
+  submittedBy String?
+  createdAt   DateTime @default(now())
+}

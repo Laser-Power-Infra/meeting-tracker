@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-20T12:20:11.960Z",
+  "title": "Design System: Meeting Tracker",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Ground Grey",
+        "canonical": "#f5f5f7",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.005 286)",
+          "oklch(39% 0.006 286)",
+          "oklch(51% 0.006 286)",
+          "oklch(63% 0.005 286)",
+          "oklch(75% 0.004 286)",
+          "oklch(87% 0.002 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.001 286)",
+          "oklch(27% 0.002 286)",
+          "oklch(39% 0.002 286)",
+          "oklch(51% 0.002 286)",
+          "oklch(63% 0.002 286)",
+          "oklch(75% 0.001 286)",
+          "oklch(87% 0.001 286)",
+          "oklch(95% 0.000 286)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1d1f",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.005 286)",
+          "oklch(39% 0.006 286)",
+          "oklch(51% 0.006 286)",
+          "oklch(63% 0.005 286)",
+          "oklch(75% 0.004 286)",
+          "oklch(87% 0.002 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "text-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#6e6e73",
+        "tonalRamp": [
+          "oklch(15% 0.004 286)",
+          "oklch(27% 0.006 286)",
+          "oklch(39% 0.008 286)",
+          "oklch(51% 0.008 286)",
+          "oklch(63% 0.007 286)",
+          "oklch(75% 0.005 286)",
+          "oklch(87% 0.003 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Control Line",
+        "canonical": "#86868b",
+        "tonalRamp": [
+          "oklch(15% 0.004 286)",
+          "oklch(27% 0.006 286)",
+          "oklch(39% 0.008 286)",
+          "oklch(51% 0.008 286)",
+          "oklch(63% 0.007 286)",
+          "oklch(75% 0.005 286)",
+          "oklch(87% 0.003 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e8e8ed",
+        "tonalRamp": [
+          "oklch(15% 0.004 286)",
+          "oklch(27% 0.006 286)",
+          "oklch(39% 0.008 286)",
+          "oklch(51% 0.008 286)",
+          "oklch(63% 0.007 286)",
+          "oklch(75% 0.005 286)",
+          "oklch(87% 0.003 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "fill": {
+        "role": "neutral",
+        "displayName": "Fill",
+        "canonical": "#f0f0f3",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.005 286)",
+          "oklch(39% 0.006 286)",
+          "oklch(51% 0.006 286)",
+          "oklch(63% 0.005 286)",
+          "oklch(75% 0.004 286)",
+          "oklch(87% 0.002 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "canonical": "#0071e3",
+        "tonalRamp": [
+          "oklch(15% 0.086 255)",
+          "oklch(27% 0.143 255)",
+          "oklch(39% 0.190 255)",
+          "oklch(51% 0.190 255)",
+          "oklch(63% 0.171 255)",
+          "oklch(75% 0.124 255)",
+          "oklch(87% 0.066 255)",
+          "oklch(95% 0.028 255)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Action Blue (hover)",
+        "canonical": "#0068d1",
+        "tonalRamp": [
+          "oklch(15% 0.081 255)",
+          "oklch(27% 0.135 255)",
+          "oklch(39% 0.180 255)",
+          "oklch(51% 0.180 255)",
+          "oklch(63% 0.162 255)",
+          "oklch(75% 0.117 255)",
+          "oklch(87% 0.063 255)",
+          "oklch(95% 0.027 255)"
+        ]
+      },
+      "accent-active": {
+        "role": "primary",
+        "displayName": "Action Blue (pressed)",
+        "canonical": "#005fc0",
+        "tonalRamp": [
+          "oklch(15% 0.077 255)",
+          "oklch(27% 0.128 255)",
+          "oklch(39% 0.170 255)",
+          "oklch(51% 0.170 255)",
+          "oklch(63% 0.153 255)",
+          "oklch(75% 0.111 255)",
+          "oklch(87% 0.059 255)",
+          "oklch(95% 0.026 255)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Link Blue",
+        "canonical": "#0066cc",
+        "tonalRamp": [
+          "oklch(15% 0.077 255)",
+          "oklch(27% 0.128 255)",
+          "oklch(39% 0.170 255)",
+          "oklch(51% 0.170 255)",
+          "oklch(63% 0.153 255)",
+          "oklch(75% 0.111 255)",
+          "oklch(87% 0.059 255)",
+          "oklch(95% 0.026 255)"
+        ]
+      },
+      "danger": {
+        "role": "secondary",
+        "displayName": "Remove Red",
+        "canonical": "#c4001a",
+        "tonalRamp": [
+          "oklch(15% 0.090 25)",
+          "oklch(27% 0.150 25)",
+          "oklch(39% 0.200 25)",
+          "oklch(51% 0.200 25)",
+          "oklch(63% 0.180 25)",
+          "oklch(75% 0.130 25)",
+          "oklch(87% 0.070 25)",
+          "oklch(95% 0.030 25)"
+        ]
+      },
+      "danger-bg": {
+        "role": "secondary",
+        "displayName": "Remove Red tint",
+        "canonical": "#fff1f2",
+        "tonalRamp": [
+          "oklch(15% 0.023 15)",
+          "oklch(27% 0.038 15)",
+          "oklch(39% 0.050 15)",
+          "oklch(51% 0.050 15)",
+          "oklch(63% 0.045 15)",
+          "oklch(75% 0.033 15)",
+          "oklch(87% 0.017 15)",
+          "oklch(95% 0.007 15)"
+        ]
+      },
+      "danger-text": {
+        "role": "secondary",
+        "displayName": "Remove Red text",
+        "canonical": "#8a0012",
+        "tonalRamp": [
+          "oklch(15% 0.068 25)",
+          "oklch(27% 0.112 25)",
+          "oklch(39% 0.150 25)",
+          "oklch(51% 0.150 25)",
+          "oklch(63% 0.135 25)",
+          "oklch(75% 0.098 25)",
+          "oklch(87% 0.052 25)",
+          "oklch(95% 0.022 25)"
+        ]
+      },
+      "ok": {
+        "role": "secondary",
+        "displayName": "Done Green",
+        "canonical": "#1d7a33",
+        "tonalRamp": [
+          "oklch(15% 0.063 148)",
+          "oklch(27% 0.105 148)",
+          "oklch(39% 0.140 148)",
+          "oklch(51% 0.140 148)",
+          "oklch(63% 0.126 148)",
+          "oklch(75% 0.091 148)",
+          "oklch(87% 0.049 148)",
+          "oklch(95% 0.021 148)"
+        ]
+      },
+      "ok-bg": {
+        "role": "secondary",
+        "displayName": "Done Green tint",
+        "canonical": "#eefaf0",
+        "tonalRamp": [
+          "oklch(15% 0.023 150)",
+          "oklch(27% 0.038 150)",
+          "oklch(39% 0.050 150)",
+          "oklch(51% 0.050 150)",
+          "oklch(63% 0.045 150)",
+          "oklch(75% 0.033 150)",
+          "oklch(87% 0.017 150)",
+          "oklch(95% 0.007 150)"
+        ]
+      },
+      "ok-text": {
+        "role": "secondary",
+        "displayName": "Done Green text",
+        "canonical": "#14561f",
+        "tonalRamp": [
+          "oklch(15% 0.050 148)",
+          "oklch(27% 0.083 148)",
+          "oklch(39% 0.110 148)",
+          "oklch(51% 0.110 148)",
+          "oklch(63% 0.099 148)",
+          "oklch(75% 0.072 148)",
+          "oklch(87% 0.038 148)",
+          "oklch(95% 0.017 148)"
+        ]
+      },
+      "hue-0": {
+        "role": "tertiary",
+        "displayName": "Person hue: plum",
+        "canonical": "#8944ab",
+        "tonalRamp": [
+          "oklch(15% 0.077 315)",
+          "oklch(27% 0.128 315)",
+          "oklch(39% 0.170 315)",
+          "oklch(51% 0.170 315)",
+          "oklch(63% 0.153 315)",
+          "oklch(75% 0.111 315)",
+          "oklch(87% 0.059 315)",
+          "oklch(95% 0.026 315)"
+        ]
+      },
+      "hue-1": {
+        "role": "tertiary",
+        "displayName": "Person hue: indigo",
+        "canonical": "#6e56cf",
+        "tonalRamp": [
+          "oklch(15% 0.077 285)",
+          "oklch(27% 0.128 285)",
+          "oklch(39% 0.170 285)",
+          "oklch(51% 0.170 285)",
+          "oklch(63% 0.153 285)",
+          "oklch(75% 0.111 285)",
+          "oklch(87% 0.059 285)",
+          "oklch(95% 0.026 285)"
+        ]
+      },
+      "hue-2": {
+        "role": "tertiary",
+        "displayName": "Person hue: crimson",
+        "canonical": "#d30f45",
+        "tonalRamp": [
+          "oklch(15% 0.099 15)",
+          "oklch(27% 0.165 15)",
+          "oklch(39% 0.220 15)",
+          "oklch(51% 0.220 15)",
+          "oklch(63% 0.198 15)",
+          "oklch(75% 0.143 15)",
+          "oklch(87% 0.077 15)",
+          "oklch(95% 0.033 15)"
+        ]
+      },
+      "hue-3": {
+        "role": "tertiary",
+        "displayName": "Person hue: teal",
+        "canonical": "#0c817b",
+        "tonalRamp": [
+          "oklch(15% 0.041 190)",
+          "oklch(27% 0.068 190)",
+          "oklch(39% 0.090 190)",
+          "oklch(51% 0.090 190)",
+          "oklch(63% 0.081 190)",
+          "oklch(75% 0.058 190)",
+          "oklch(87% 0.032 190)",
+          "oklch(95% 0.013 190)"
+        ]
+      },
+      "hue-4": {
+        "role": "tertiary",
+        "displayName": "Person hue: burnt orange",
+        "canonical": "#c2410c",
+        "tonalRamp": [
+          "oklch(15% 0.077 40)",
+          "oklch(27% 0.128 40)",
+          "oklch(39% 0.170 40)",
+          "oklch(51% 0.170 40)",
+          "oklch(63% 0.153 40)",
+          "oklch(75% 0.111 40)",
+          "oklch(87% 0.059 40)",
+          "oklch(95% 0.026 40)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One page title per screen. 1.75rem at 640px and below; 1.5rem on sign-in."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Group names, card headings, empty-state headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Rows, table cells, inputs; weight 500 for button labels."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Nav links, notices, card sub-lines."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and legends; at weight 400 in Secondary Ink for hints, counts and row actions."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Table headers and the pill."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow",
+        "value": "0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -12px rgba(0, 0, 0, 0.12)",
+        "purpose": "Surface lift on lists, tables, cards and empty states. The only elevation level."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 4px rgba(0, 113, 227, 0.18)",
+        "purpose": "Focused input, with an Action Blue border."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #0071e3; outline-offset: 2px",
+        "purpose": "Keyboard focus on links and buttons; inset 3px on list rows."
+      },
+      {
+        "name": "bar-glass",
+        "value": "background: rgba(255, 255, 255, 0.8); backdrop-filter: saturate(180%) blur(20px)",
+        "purpose": "The sticky top bar only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "state",
+        "value": "0.18s",
+        "purpose": "Background, colour, border and shadow changes; button press scales to 0.98."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "0.2s translate(2px, -2px)",
+        "purpose": "The row arrow on hover."
+      },
+      {
+        "name": "shimmer",
+        "value": "1.4s ease infinite",
+        "purpose": "Loading skeletons."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transitions 0.01ms, animations none",
+        "purpose": "Applied under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled action in a form or page head.",
+      "html": "<button class=\"ds-btn\">Submit recording</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 18px; font: 500 0.9375rem/1.47 var(--font); color: #fff; background: var(--accent); border: 0; border-radius: var(--r-control); cursor: pointer; transition: background-color 0.18s var(--ease), transform 0.18s var(--ease); } .ds-btn:hover { background: var(--accent-hover); } .ds-btn:active { background: var(--accent-active); transform: scale(0.98); } .ds-btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary entry points such as Add a tracker and Clear search.",
+      "html": "<button class=\"ds-btn-quiet\">Add a tracker</button>",
+      "css": ".ds-btn-quiet { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 18px; font: 500 0.9375rem/1.47 var(--font); color: var(--link); background: rgba(0, 113, 227, 0.1); border: 0; border-radius: var(--r-control); cursor: pointer; transition: background-color 0.18s var(--ease), transform 0.18s var(--ease); } .ds-btn-quiet:hover { background: rgba(0, 113, 227, 0.16); } .ds-btn-quiet:active { transform: scale(0.98); } .ds-btn-quiet:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirms a removal; appears only inside an inline confirmation.",
+      "html": "<button class=\"ds-btn-danger\">Remove person</button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 18px; font: 500 0.9375rem/1.47 var(--font); color: #fff; background: var(--danger); border: 0; border-radius: var(--r-control); cursor: pointer; transition: background-color 0.18s var(--ease), transform 0.18s var(--ease); } .ds-btn-danger:hover { background: #a80016; } .ds-btn-danger:active { transform: scale(0.98); } .ds-btn-danger:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label above, control, optional hint below.",
+      "html": "<label class=\"ds-field\"><span>Google Drive link</span><input type=\"url\" placeholder=\"https://drive.google.com/file/d/…\"><small>In Drive, open the video, choose Share, then Copy link.</small></label>",
+      "css": ".ds-field { display: grid; gap: 6px; font-family: var(--font); max-width: 420px; } .ds-field > span { font-size: 0.8125rem; font-weight: 500; color: var(--text); } .ds-field small { font-size: 0.8125rem; color: var(--text-2); } .ds-field input { width: 100%; min-height: 40px; padding: 8px 12px; font: 400 0.9375rem/1.47 var(--font); color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-control); transition: border-color 0.18s var(--ease), box-shadow 0.18s var(--ease); } .ds-field input::placeholder { color: #636368; } .ds-field input:hover { border-color: #6e6e73; } .ds-field input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.18); }"
+    },
+    {
+      "name": "Search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Live filter above a grouped list.",
+      "html": "<label class=\"ds-search\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"7\" r=\"4.5\"/><path d=\"M10.5 10.5 14 14\"/></svg><input type=\"search\" placeholder=\"Search trackers\" aria-label=\"Search trackers\"></label>",
+      "css": ".ds-search { display: block; position: relative; max-width: 420px; } .ds-search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-2); pointer-events: none; } .ds-search input { width: 100%; min-height: 40px; padding: 8px 12px 8px 36px; font: 400 0.9375rem/1.47 var(--font); color: var(--text); background: #e8e8ed; border: 1px solid transparent; border-radius: var(--r-control); transition: border-color 0.18s var(--ease), box-shadow 0.18s var(--ease), background-color 0.18s var(--ease); } .ds-search input::placeholder { color: #636368; } .ds-search input:hover { background: #e3e3e8; } .ds-search input:focus { outline: none; background: var(--surface); border-color: var(--accent); box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.18); }"
+    },
+    {
+      "name": "Top Bar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky translucent bar: wordmark, text links, account.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-brand\" href=\"#\">Meeting Tracker</a><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Trackers</a><a href=\"#\">Meetings</a><a href=\"#\">Submit recording</a></nav><a class=\"ds-signout\" href=\"#\">Sign out</a></header>",
+      "css": ".ds-bar { display: flex; align-items: center; gap: 8px 28px; min-height: 52px; padding: 0 24px; font-family: var(--font); background: rgba(255, 255, 255, 0.8); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--line-soft); } .ds-brand { font-size: 0.9375rem; font-weight: 600; letter-spacing: -0.01em; color: var(--text); text-decoration: none; } .ds-nav { display: flex; gap: 2px; flex: 1; } .ds-nav a { padding: 6px 12px; border-radius: 8px; font-size: 0.875rem; color: var(--text-2); text-decoration: none; white-space: nowrap; transition: background-color 0.18s var(--ease), color 0.18s var(--ease); } .ds-nav a:hover { color: var(--text); background: rgba(0, 0, 0, 0.04); } .ds-nav a[aria-current=\"page\"] { color: var(--text); background: rgba(0, 0, 0, 0.07); font-weight: 500; } .ds-nav a:focus-visible, .ds-signout:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; } .ds-signout { font-size: 0.8125rem; color: var(--link); text-decoration: none; } .ds-signout:hover { text-decoration: underline; }"
+    },
+    {
+      "name": "Grouped List",
+      "kind": "custom",
+      "refersTo": "list-row",
+      "description": "Signature pattern: person heading with dot and count over a white list of full-width link rows.",
+      "html": "<section class=\"ds-group\"><div class=\"ds-group-head\"><h2><i class=\"ds-dot\"></i>Person name</h2><span>2</span></div><ul class=\"ds-list\"><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-name\">Aluminium Strip Line</span><span class=\"ds-go\">Open in Sheets<svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3M4 3h5v5\"/></svg></span></a></li><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-name\">CCV Line Building</span><span class=\"ds-go\">Open in Sheets<svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9 9 3M4 3h5v5\"/></svg></span></a></li></ul></section>",
+      "css": ".ds-group { font-family: var(--font); background: var(--bg); padding: 16px; } .ds-group-head { display: flex; align-items: baseline; gap: 10px; padding: 0 16px 8px; } .ds-group-head h2 { margin: 0; display: inline-flex; align-items: center; font-size: 1.0625rem; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; color: var(--text); } .ds-group-head span { font-size: 0.8125rem; color: var(--text-2); font-variant-numeric: tabular-nums; } .ds-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; background: #0c817b; } .ds-list { list-style: none; margin: 0; padding: 0; background: var(--surface); border-radius: var(--r-group); box-shadow: var(--shadow); overflow: hidden; } .ds-row { position: relative; display: flex; align-items: center; gap: 16px; min-height: 48px; padding: 10px 16px; font-size: 0.9375rem; color: var(--text); text-decoration: none; transition: background-color 0.18s var(--ease); } .ds-list li + li .ds-row::before { content: \"\"; position: absolute; top: 0; left: 16px; right: 0; height: 1px; background: var(--line-soft); } .ds-row:hover { background: var(--fill); } .ds-row:active { background: #e8e8ed; } .ds-row:focus-visible { outline: 3px solid var(--ring); outline-offset: -3px; border-radius: 10px; } .ds-name { flex: 1; min-width: 0; } .ds-go { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8125rem; color: var(--link); white-space: nowrap; } .ds-row svg { transition: transform 0.2s var(--ease); } .ds-row:hover svg { transform: translate(2px, -2px); }"
+    },
+    {
+      "name": "Person Dot",
+      "kind": "custom",
+      "refersTo": "person-dot",
+      "description": "An 8px hue dot before a tracked person's name; the only use of the five person hues.",
+      "html": "<span class=\"ds-who\" style=\"--hue:#8944ab\"><i></i>Hue 0</span><span class=\"ds-who\" style=\"--hue:#6e56cf\"><i></i>Hue 1</span><span class=\"ds-who\" style=\"--hue:#d30f45\"><i></i>Hue 2</span><span class=\"ds-who\" style=\"--hue:#0c817b\"><i></i>Hue 3</span><span class=\"ds-who\" style=\"--hue:#c2410c\"><i></i>Hue 4</span>",
+      "css": ".ds-who { display: inline-flex; align-items: center; margin-right: 16px; font: 400 0.9375rem/1.47 var(--font); color: var(--text); white-space: nowrap; } .ds-who i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; background: var(--hue); }"
+    },
+    {
+      "name": "Pill",
+      "kind": "chip",
+      "refersTo": "pill",
+      "description": "Static role or status label in a table cell.",
+      "html": "<span class=\"ds-pill\">received</span>",
+      "css": ".ds-pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font: 500 0.75rem/1.47 var(--font); background: var(--fill); color: #48484d; text-transform: capitalize; }"
+    },
+    {
+      "name": "Notice",
+      "kind": "custom",
+      "refersTo": "notice-error",
+      "description": "Result of a form action, shown above the content.",
+      "html": "<p class=\"ds-notice ds-notice-error\" role=\"alert\">Enter a valid email address.</p><p class=\"ds-notice ds-notice-ok\" role=\"status\">Recording submitted. It is now listed under Meetings.</p>",
+      "css": ".ds-notice { display: flex; gap: 10px; margin: 0 0 12px; padding: 12px 16px; border-radius: 12px; font: 400 0.875rem/1.47 var(--font); } .ds-notice-error { background: var(--danger-bg); color: #8a0012; } .ds-notice-ok { background: var(--ok-bg); color: #14561f; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White form container on the grey ground.",
+      "html": "<div class=\"ds-card-wrap\"><div class=\"ds-card\"><h2>Add a tracker</h2><p>Using a name that already exists updates that tracker's link.</p></div></div>",
+      "css": ".ds-card-wrap { background: var(--bg); padding: 16px; } .ds-card { max-width: 560px; padding: 24px; background: var(--surface); border-radius: var(--r-group); box-shadow: var(--shadow); font-family: var(--font); } .ds-card h2 { margin: 0 0 4px; font-size: 1.0625rem; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; color: var(--text); } .ds-card p { margin: 0; font-size: 0.875rem; color: var(--text-2); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Settings List",
+    "overview": "Meeting Tracker reads like a system settings pane in Apple's light interface language: a grey ground, white grouped lists with inset hairlines, near-black system type at a fixed scale, and one blue reserved for things you can act on. The page is a list of destinations, so every surface is built to be scanned top to bottom and left with one click.\n\nDensity is comfortable rather than tight: 48px rows, 40px controls, a single 1080px column. Nothing decorates. The only colour beyond blue and the two status tints is a small dot that identifies whose meetings a thing belongs to. The system is light only, by decision: it is used at a desk in a daylit office. It does not take the admin-template arrangement of sidebar, stat cards and bordered data grid.",
+    "keyCharacteristics": [
+      "Grey ground, white surfaces, one soft shadow.",
+      "One blue for actions and focus; grey for where you are.",
+      "System type, fixed sizes, weight 400 to 600 only.",
+      "A person is a colour dot plus their name, everywhere.",
+      "Light theme only."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Blue means \"you can act here\" or \"focus is here\". The current page in the nav is a grey fill, never blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dot Is The Person Rule",
+        "body": "Person hues appear only as an 8px dot beside that person's name. They are never text, fills, borders or status.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Scale Rule",
+        "body": "Sizes are fixed rem steps, not fluid. The only responsive change is the page title. No uppercase, no letter-spaced labels; numbers in tables and counts are tabular.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lift Rule",
+        "body": "A surface is either on the ground with the surface lift or it is the ground. Surfaces do not nest and shadows do not change on hover.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Inset Hairline Rule",
+        "body": "List separators begin where the text begins. Grouped surfaces have no outer border; the shadow and the ground define their edge.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** put content on white surfaces with the surface lift over the grey ground, at 14px corners.",
+      "**Do** keep one filled blue button per form and use the quiet button or a text link for everything secondary.",
+      "**Do** show a tracked person as dot plus name wherever they appear, using the hue from `ownerHue()`.",
+      "**Do** align group headings, row text and hairlines to the same 16px inset.",
+      "**Do** keep controls at 40px and rows at 48px or taller, with a visible 3px blue focus ring.",
+      "**Do** report results in a notice above the content, in plain words.",
+      "**Do** keep forms working without JavaScript: disclosure and confirmation use native `details`."
+    ],
+    "donts": [
+      "**Don't** add a dark theme; the system is light only by decision.",
+      "**Don't** use blue for the current nav item, for decoration or for status.",
+      "**Don't** use person hues for anything but the dot.",
+      "**Don't** add a second shadow level, nest surfaces, or put an outer border on a grouped surface.",
+      "**Don't** blur or tint anything except the top bar.",
+      "**Don't** set uppercase or letter-spaced labels, or scale type fluidly.",
+      "**Don't** draw or invent a logo; the wordmark stands alone until `public/logo.png` is supplied.",
+      "**Don't** rebuild pages as a sidebar, stat cards and a bordered data grid."
+    ]
+  }
+}
